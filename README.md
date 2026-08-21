@@ -4,6 +4,7 @@
 * **Título de la Web Story:** *The Winningest Cities in North American Sports* (*What makes a "Titletown"?*)
 * **Autor:** Sam Vickars, en *ThePudding* (Noviembre de 2018).
 * **URL:** [https://pudding.cool/2018/11/titletowns/](https://pudding.cool/2018/11/titletowns/)
+* **Por:** Andrés Vidal
 
 ---
 ![Title Town](image.png)
